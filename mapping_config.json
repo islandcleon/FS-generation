@@ -1,0 +1,340 @@
+{
+  "entries": {
+    "accruals": {
+      "keyword": "Other Payables",
+      "sign": -1,
+      "confidence": 0.36363636363636365,
+      "source": "auto-confirmed",
+      "label": "Accruals",
+      "mode": "balance"
+    },
+    "accumulated losses": {
+      "keyword": "Retained Earnings/(Loss) b/f",
+      "sign": -1,
+      "confidence": 0.36363636363636365,
+      "source": "auto-confirmed",
+      "label": "Accumulated losses",
+      "mode": "balance"
+    },
+    "bbb development limited republic mauritius": {
+      "keyword": "Deferred tax liabilities",
+      "sign": 1,
+      "confidence": 0.29696969696969694,
+      "source": "auto-unconfirmed",
+      "label": "BBB Development Limited\n(Republic of Mauritius)",
+      "mode": "balance"
+    },
+    "beginning financial year": {
+      "keyword": "Finance costs",
+      "sign": 1,
+      "confidence": 0.2648648648648649,
+      "source": "config",
+      "label": "At the beginning of the financial year",
+      "mode": "balance"
+    },
+    "beginning year end year": {
+      "keyword": "Retained Earnings/(Loss) b/f",
+      "sign": 1,
+      "confidence": 0.2857142857142857,
+      "source": "auto-unconfirmed",
+      "label": "At beginning of the year and end of the year",
+      "mode": "balance"
+    },
+    "cash cash equivalents": {
+      "keyword": "Cash & Cash at Bank",
+      "sign": 1,
+      "confidence": 0.6857142857142857,
+      "source": "config",
+      "label": "Cash and cash equivalents",
+      "mode": "balance"
+    },
+    "cash cash equivalents beginning financial year": {
+      "keyword": "Cash & Cash at Bank",
+      "sign": 1,
+      "confidence": 0.30333333333333334,
+      "source": "auto-unconfirmed",
+      "label": "Cash and cash equivalents at beginning of the financial year",
+      "mode": "balance"
+    },
+    "cash cash equivalents end financial year": {
+      "keyword": "Cash & Cash at Bank",
+      "sign": 1,
+      "confidence": 0.4444444444444444,
+      "source": "auto-confirmed",
+      "label": "Cash and cash equivalents at end of the financial year",
+      "mode": "balance"
+    },
+    "cash used operations": {
+      "keyword": "Other operating expenses",
+      "sign": 1,
+      "confidence": 0.3818181818181818,
+      "source": "auto-unconfirmed",
+      "label": "Cash used in operations",
+      "mode": "balance"
+    },
+    "conversion shares note": {
+      "keyword": "Interest Income",
+      "sign": 1,
+      "confidence": 0.34054054054054056,
+      "source": "config",
+      "label": "Conversion of shares (Note A)",
+      "mode": "balance"
+    },
+    "deferred tax liability": {
+      "keyword": "Deferred tax liabilities",
+      "sign": -1,
+      "confidence": 0.9130434782608695,
+      "source": "auto-confirmed",
+      "label": "Deferred tax liability",
+      "mode": "balance"
+    },
+    "effect exchange rate changes cash cash equivalents": {
+      "keyword": "Cash & Cash at Bank",
+      "sign": 1,
+      "confidence": 0.26249999999999996,
+      "source": "auto-unconfirmed",
+      "label": "Effect of exchange rate changes on cash and cash equivalents",
+      "mode": "balance"
+    },
+    "end financial year": {
+      "keyword": "Finance costs",
+      "sign": 1,
+      "confidence": 0.3161290322580645,
+      "source": "config",
+      "label": "At the end of the financial year",
+      "mode": "balance"
+    },
+    "exchange differences": {
+      "keyword": "Redeemable convertible preference shares",
+      "sign": 1,
+      "confidence": 0.30333333333333334,
+      "source": "auto-unconfirmed",
+      "label": "Exchange differences",
+      "mode": "balance"
+    },
+    "finance costs": {
+      "keyword": "Finance costs",
+      "sign": 1,
+      "confidence": 1.0,
+      "source": "auto-confirmed",
+      "label": "Finance costs",
+      "mode": "balance"
+    },
+    "income tax expense": {
+      "keyword": "Income Tax",
+      "sign": -1,
+      "confidence": 0.7142857142857143,
+      "source": "auto-confirmed",
+      "label": "Income tax expense",
+      "mode": "balance"
+    },
+    "income tax expense recognised profit or loss": {
+      "keyword": "Income Tax",
+      "sign": 1,
+      "confidence": 0.37037037037037035,
+      "source": "config",
+      "label": "Income tax expense recognised in profit or loss",
+      "mode": "balance"
+    },
+    "income tax liabilities": {
+      "keyword": "Deferred tax liabilities",
+      "sign": 1,
+      "confidence": 0.517391304347826,
+      "source": "auto-unconfirmed",
+      "label": "Income tax liabilities",
+      "mode": "balance"
+    },
+    "income tax using statutory tax rate 17 2022 17": {
+      "keyword": "Income Tax",
+      "sign": 1,
+      "confidence": 0.25,
+      "source": "auto-unconfirmed",
+      "label": "Income tax using the statutory tax rate of 17% (2022: 17%)",
+      "mode": "balance"
+    },
+    "interest expense": {
+      "keyword": "Interest Income",
+      "sign": 1,
+      "confidence": 0.4516129032258064,
+      "source": "auto-unconfirmed",
+      "label": "Interest expense",
+      "mode": "balance"
+    },
+    "interest expense charged by immediate holding company": {
+      "keyword": "Amount due to holding company",
+      "sign": 1,
+      "confidence": 0.37215189873417714,
+      "source": "auto-unconfirmed",
+      "label": "Interest expense charged by immediate holding company",
+      "mode": "balance"
+    },
+    "interest expenses": {
+      "keyword": "Interest Income",
+      "sign": 1,
+      "confidence": 0.4375,
+      "source": "auto-unconfirmed",
+      "label": "Interest expenses",
+      "mode": "balance"
+    },
+    "interest income": {
+      "keyword": "Interest Income",
+      "sign": -1,
+      "confidence": 1.0,
+      "source": "config",
+      "label": "Interest income",
+      "mode": "balance"
+    },
+    "interest paid": {
+      "keyword": "Interest Income",
+      "sign": 1,
+      "confidence": 0.5,
+      "source": "auto-unconfirmed",
+      "label": "Interest paid",
+      "mode": "balance"
+    },
+    "interest received": {
+      "keyword": "Interest Income",
+      "sign": -1,
+      "confidence": 0.625,
+      "source": "auto-confirmed",
+      "label": "Interest received",
+      "mode": "balance"
+    },
+    "investment subsidiary": {
+      "keyword": "Investment in Subsidiary Companies",
+      "sign": 1,
+      "confidence": 0.8076923076923077,
+      "source": "auto-confirmed",
+      "label": "Investment in a subsidiary",
+      "mode": "balance"
+    },
+    "net decrease increase cash cash equivalents": {
+      "keyword": "Cash & Cash at Bank",
+      "sign": 1,
+      "confidence": 0.29473684210526313,
+      "source": "auto-unconfirmed",
+      "label": "Net (decrease)/increase in cash and cash equivalents",
+      "mode": "balance"
+    },
+    "operating loss before changes working capital": {
+      "keyword": "Share Capital",
+      "sign": 1,
+      "confidence": 0.2655172413793103,
+      "source": "auto-unconfirmed",
+      "label": "Operating loss before changes in working capital",
+      "mode": "balance"
+    },
+    "other income": {
+      "keyword": "Other income",
+      "sign": -1,
+      "confidence": 1.0,
+      "source": "auto-confirmed",
+      "label": "Other income",
+      "mode": "balance"
+    },
+    "other operating expenses": {
+      "keyword": "Other operating expenses",
+      "sign": -1,
+      "confidence": 1.0,
+      "source": "auto-confirmed",
+      "label": "Other operating expenses",
+      "mode": "balance"
+    },
+    "other payables": {
+      "keyword": "Other Payables",
+      "sign": -1,
+      "confidence": 1.0,
+      "source": "config",
+      "label": "Other payables",
+      "mode": "balance"
+    },
+    "other receivables": {
+      "keyword": "Other Receivables",
+      "sign": 1,
+      "confidence": 1.0,
+      "source": "config",
+      "label": "Other receivables",
+      "mode": "balance"
+    },
+    "others": {
+      "keyword": "Other Payables",
+      "sign": 1,
+      "confidence": 0.42,
+      "source": "auto-unconfirmed",
+      "label": "Others",
+      "mode": "balance"
+    },
+    "redemption redeemable convertible preference shares": {
+      "keyword": "Redeemable convertible preference shares",
+      "sign": 1,
+      "confidence": 0.6153846153846153,
+      "source": "auto-unconfirmed",
+      "label": "Redemption of redeemable convertible preference shares",
+      "mode": "balance"
+    },
+    "redemptions": {
+      "keyword": "Retained Earnings/(Loss) b/f",
+      "sign": 1,
+      "confidence": 0.2648648648648649,
+      "source": "auto-unconfirmed",
+      "label": "Redemptions",
+      "mode": "balance"
+    },
+    "repayment holding company": {
+      "keyword": "Amount due to holding company",
+      "sign": 1,
+      "confidence": 0.7843137254901961,
+      "source": "auto-confirmed",
+      "label": "Repayment to holding company",
+      "mode": "balance"
+    },
+    "return capital contribution from subsidiary": {
+      "keyword": "Capital contribution",
+      "sign": 1,
+      "confidence": 0.44444444444444436,
+      "source": "auto-unconfirmed",
+      "label": "Return of capital contribution from subsidiary",
+      "mode": "balance"
+    },
+    "share capital": {
+      "keyword": "Share Capital",
+      "sign": -1,
+      "confidence": 1.0,
+      "source": "auto-confirmed",
+      "label": "Share capital",
+      "mode": "balance"
+    },
+    "tax paid": {
+      "keyword": "Deferred tax liabilities",
+      "sign": 1,
+      "confidence": 0.26249999999999996,
+      "source": "auto-unconfirmed",
+      "label": "Tax paid",
+      "mode": "balance"
+    },
+    "under over provision respect prior years": {
+      "keyword": "Provision for Income Tax",
+      "sign": 1,
+      "confidence": 0.30333333333333334,
+      "source": "auto-unconfirmed",
+      "label": "- Under/(Over) provision in respect of prior years",
+      "mode": "balance"
+    },
+    "under provision respect prior years": {
+      "keyword": "Provision for Income Tax",
+      "sign": 1,
+      "confidence": 0.3309090909090909,
+      "source": "config",
+      "label": "Under provision in respect of prior years",
+      "mode": "balance"
+    },
+    "unquoted equity investment cost": {
+      "keyword": "Investment in Subsidiary Companies",
+      "sign": 1,
+      "confidence": 0.3161290322580645,
+      "source": "auto-unconfirmed",
+      "label": "Unquoted equity investment, at cost",
+      "mode": "balance"
+    }
+  }
+}

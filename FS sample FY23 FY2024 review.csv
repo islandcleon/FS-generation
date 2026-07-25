@@ -1,0 +1,71 @@
+table,row_label,matched_keyword,mode,sign,confidence,match_source,old_value_now_prior_year,new_current_year_value,status
+For the Financial Year Ended 30 September 2023,Interest income,Interest Income,balance,-1,1.00,auto-confirmed,1761.0,1832.14,OK
+For the Financial Year Ended 30 September 2023,Other income,Other income,balance,-1,1.00,auto-confirmed,2350.0,704.8399999999999,OK
+For the Financial Year Ended 30 September 2023,Finance costs,Finance costs,balance,1,1.00,auto-confirmed,0.0,0.0,OK
+For the Financial Year Ended 30 September 2023,Other operating expenses,Other operating expenses,balance,-1,1.00,auto-confirmed,-14106.0,-12029.19,OK
+For the Financial Year Ended 30 September 2023,(Loss)/profit before tax,,,,0.00,subtotal,-9995.0,,SUBTOTAL - complete/verify manually
+For the Financial Year Ended 30 September 2023,Income tax expense,Income Tax,balance,-1,0.71,auto-confirmed,-1564.0,-130.7,OK
+For the Financial Year Ended 30 September 2023,"Loss for the year, representing total comprehensive loss for the year",,,,0.00,subtotal,-11559.0,,SUBTOTAL - complete/verify manually
+As at 30 September 2023,Investment in a subsidiary,Investment in Subsidiary Companies,balance,1,0.81,auto-confirmed,57117635.0,57117634.84,OK
+As at 30 September 2023,Other receivables,Other Receivables,balance,1,1.00,auto-confirmed,7838.0,7839.0,OK
+As at 30 September 2023,Cash and cash equivalents,Cash & Cash at Bank,balance,1,0.69,auto-confirmed,114238.0,104875.47,OK
+As at 30 September 2023,(unlabeled subtotal row),,,,0.00,subtotal,122076.0,,SUBTOTAL - complete/verify manually
+As at 30 September 2023,Total assets,,,,0.00,subtotal,57239711.0,,SUBTOTAL - complete/verify manually
+As at 30 September 2023,Share capital,Share Capital,balance,-1,1.00,auto-confirmed,98913001.0,98913000.78,OK
+As at 30 September 2023,Accumulated losses,Retained Earnings/(Loss) b/f,balance,-1,0.36,auto-confirmed,-46112747.0,-46112746.99,OK
+As at 30 September 2023,Total equity,,,,0.00,subtotal,52800254.0,,SUBTOTAL - complete/verify manually
+As at 30 September 2023,Deferred tax liability,Deferred tax liabilities,balance,-1,0.91,auto-confirmed,4435431.0,4435431.0,OK
+As at 30 September 2023,Other payables,Other Payables,balance,-1,1.00,auto-confirmed,4026.0,4286.92,OK
+As at 30 September 2023,Income tax liabilities,Deferred tax liabilities,balance,1,0.52,auto-unconfirmed,0.0,,UNRECONCILED - please complete manually
+As at 30 September 2023,(unlabeled subtotal row),,,,0.00,subtotal,4026.0,,SUBTOTAL - complete/verify manually
+As at 30 September 2023,Total liabilities,,,,0.00,subtotal,4439457.0,,SUBTOTAL - complete/verify manually
+As at 30 September 2023,Total equity and liabilities,,,,0.00,subtotal,57239711.0,,SUBTOTAL - complete/verify manually
+For the Financial Year Ended 30 September 2023,(Loss)/profit before tax,,,,0.00,subtotal,-9995.0,,SUBTOTAL - complete/verify manually
+For the Financial Year Ended 30 September 2023,Interest income,Interest Income,balance,-1,1.00,config,-1761.0,1832.14,OK
+For the Financial Year Ended 30 September 2023,Interest expenses,Interest Income,balance,1,0.44,auto-unconfirmed,0.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Exchange differences,Redeemable convertible preference shares,balance,1,0.30,auto-unconfirmed,-187.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Operating loss before changes in working capital,Share Capital,balance,1,0.27,auto-unconfirmed,-11943.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Other payables,Other Payables,balance,-1,1.00,config,-510.0,4286.92,OK
+For the Financial Year Ended 30 September 2023,Cash used in operations,Other operating expenses,balance,1,0.38,auto-unconfirmed,-12453.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Interest received,Interest Income,balance,-1,0.62,auto-confirmed,1761.0,1832.14,OK
+For the Financial Year Ended 30 September 2023,Tax paid,Deferred tax liabilities,balance,1,0.26,auto-unconfirmed,-2876.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Net cash used in operating activities,,,,0.00,subtotal,-13568.0,,SUBTOTAL - complete/verify manually
+For the Financial Year Ended 30 September 2023,Return of capital contribution from subsidiary,Capital contribution,balance,1,0.44,auto-unconfirmed,8000000.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Net cash generated from investing activity,,,,0.00,subtotal,8000000.0,,SUBTOTAL - complete/verify manually
+For the Financial Year Ended 30 September 2023,Repayment to holding company,Amount due to holding company,balance,1,0.78,auto-confirmed,0.0,0.0,OK
+For the Financial Year Ended 30 September 2023,Interest paid,Interest Income,balance,1,0.50,auto-unconfirmed,0.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Redemption of redeemable convertible preference shares,Redeemable convertible preference shares,balance,1,0.62,auto-unconfirmed,-8000000.0,0.0,OK (unconfirmed match - please verify)
+For the Financial Year Ended 30 September 2023,Net cash used in financing activities,,,,0.00,subtotal,-8000000.0,,SUBTOTAL - complete/verify manually
+For the Financial Year Ended 30 September 2023,Net (decrease)/increase in cash and cash equivalents,Cash & Cash at Bank,balance,1,0.29,auto-unconfirmed,-13568.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Effect of exchange rate changes on cash and cash equivalents,Cash & Cash at Bank,balance,1,0.26,auto-unconfirmed,187.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Cash and cash equivalents at beginning of the financial year,Cash & Cash at Bank,balance,1,0.30,auto-unconfirmed,127619.0,,UNRECONCILED - please complete manually
+For the Financial Year Ended 30 September 2023,Cash and cash equivalents at end of the financial year,Cash & Cash at Bank,balance,1,0.44,auto-confirmed,114238.0,104875.47,OK
+4.	Finance costs,Interest expense charged by immediate holding company,Amount due to holding company,balance,1,0.37,auto-unconfirmed,0.0,,UNRECONCILED - please complete manually
+The major components of income tax expense recognised in profit or loss for the years ended 30 September 2023 and 30 September 2022 were:,- Under/(Over) provision in respect of prior years,Provision for Income Tax,balance,1,0.30,auto-unconfirmed,1564.0,,UNRECONCILED - please complete manually
+The major components of income tax expense recognised in profit or loss for the years ended 30 September 2023 and 30 September 2022 were:,- Under provision in respect of prior years,Provision for Income Tax,balance,1,0.33,auto-unconfirmed,0.0,,UNRECONCILED - please complete manually
+The major components of income tax expense recognised in profit or loss for the years ended 30 September 2023 and 30 September 2022 were:,Income tax expense recognised in profit or loss,Income Tax,balance,1,0.37,auto-confirmed,1564.0,130.7,OK
+A reconciliation between tax expense and the product of accounting (loss)/profit multiplied by the applicable corporate tax rate for the financial years ended 30 September 2023 and 30 September 2022 were as follows:,(Loss)/profit before tax,,,,0.00,subtotal,-9995.0,,SUBTOTAL - complete/verify manually
+A reconciliation between tax expense and the product of accounting (loss)/profit multiplied by the applicable corporate tax rate for the financial years ended 30 September 2023 and 30 September 2022 were as follows:,Income tax using the statutory tax rate of 17% (2022: 17%),Income Tax,balance,1,0.25,auto-unconfirmed,-1699.0,,UNRECONCILED - please complete manually
+A reconciliation between tax expense and the product of accounting (loss)/profit multiplied by the applicable corporate tax rate for the financial years ended 30 September 2023 and 30 September 2022 were as follows:,Under provision in respect of prior years,Provision for Income Tax,balance,1,0.33,config,1564.0,-0.51,OK
+A reconciliation between tax expense and the product of accounting (loss)/profit multiplied by the applicable corporate tax rate for the financial years ended 30 September 2023 and 30 September 2022 were as follows:,Others,Other Payables,balance,1,0.42,auto-unconfirmed,1699.0,,UNRECONCILED - please complete manually
+A reconciliation between tax expense and the product of accounting (loss)/profit multiplied by the applicable corporate tax rate for the financial years ended 30 September 2023 and 30 September 2022 were as follows:,Income tax expense recognised in profit or loss,Income Tax,balance,1,0.37,config,1564.0,130.7,OK
+6.	Investment in a subsidiary,"Unquoted equity investment, at cost",Investment in Subsidiary Companies,balance,1,0.32,auto-unconfirmed,130417635.0,,UNRECONCILED - please complete manually
+6.	Investment in a subsidiary,At beginning of the year and end of the year,Retained Earnings/(Loss) b/f,balance,1,0.29,auto-unconfirmed,-73300000.0,,UNRECONCILED - please complete manually
+6.	Investment in a subsidiary,(unlabeled subtotal row),,,,0.00,subtotal,57117635.0,,SUBTOTAL - complete/verify manually
+The Company has following investment in subsidiary:,"BBB Development Limited
+(Republic of Mauritius)",Deferred tax liabilities,balance,1,0.30,auto-unconfirmed,100.0,,UNRECONCILED - please complete manually
+7.	Share capital,At the beginning of the financial year,Finance costs,balance,1,0.26,auto-unconfirmed,40113001.0,,UNRECONCILED - please complete manually
+7.	Share capital,Conversion of shares (Note A),Interest Income,balance,1,0.34,auto-unconfirmed,58800000.0,,UNRECONCILED - please complete manually
+7.	Share capital,At the end of financial year,Finance costs,balance,1,0.32,auto-unconfirmed,98913001.0,,UNRECONCILED - please complete manually
+7.	Share capital,At the beginning of the financial year,Finance costs,balance,1,0.26,config,66800000.0,0.0,OK
+7.	Share capital,Redemptions,Retained Earnings/(Loss) b/f,balance,1,0.26,auto-unconfirmed,-8000000.0,,UNRECONCILED - please complete manually
+7.	Share capital,Conversion of shares (Note A),Interest Income,balance,1,0.34,config,-58800000.0,-1832.14,OK
+7.	Share capital,At the end of the financial year,Finance costs,balance,1,0.32,config,0.0,0.0,OK
+7.	Share capital,Total share capital,,,,0.00,subtotal,98913001.0,,SUBTOTAL - complete/verify manually
+9.	Other payables,Accruals,Other Payables,balance,-1,0.36,auto-confirmed,4026.0,4286.92,OK
+"In addition to the related party information disclosed elsewhere in the financial statements, the following transactions with related parties took place at terms agreed between the parties during the financial year:",Interest expense,Interest Income,balance,1,0.45,auto-unconfirmed,0.0,,UNRECONCILED - please complete manually
+"At the reporting date, the aggregate carrying amounts of financial assets at amortised cost and financial liabilities at amortised cost were as follows:",Other receivables,Other Receivables,balance,1,1.00,config,7838.0,7839.0,OK
+"At the reporting date, the aggregate carrying amounts of financial assets at amortised cost and financial liabilities at amortised cost were as follows:",Cash and cash equivalents,Cash & Cash at Bank,balance,1,0.69,config,114238.0,104875.47,OK
+"At the reporting date, the aggregate carrying amounts of financial assets at amortised cost and financial liabilities at amortised cost were as follows:",Total financial assets measured at amortised cost,,,,0.00,subtotal,122076.0,,SUBTOTAL - complete/verify manually
+"At the reporting date, the aggregate carrying amounts of financial assets at amortised cost and financial liabilities at amortised cost were as follows:",Other payables,Other Payables,balance,-1,1.00,config,4026.0,4286.92,OK
+"At the reporting date, the aggregate carrying amounts of financial assets at amortised cost and financial liabilities at amortised cost were as follows:",Total financial liabilities measured at amortised cost,,,,0.00,subtotal,4026.0,,SUBTOTAL - complete/verify manually
